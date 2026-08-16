@@ -1,0 +1,17 @@
+{
+  "number": 294,
+  "name": "gcp-batch-matcher",
+  "title": "GCP Batch Matcher",
+  "niche": "cloud batch report transformation",
+  "target_user": "data engineers",
+  "primary_skill": "GCP pipeline design",
+  "secondary_skills": "Matcher, validation, documentation, privacy-aware sample data",
+  "stack": "devops",
+  "kind": "devops",
+  "workflow": "rank candidates to needs using transparent feature overlap for cloud batch report transformation.",
+  "input_data": "candidate and requirement records",
+  "expected_output": "ranked matches with explanations",
+  "uniqueness": "Domain gcp-batch addresses cloud batch report transformation; workflow matcher uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 30,
+  "workflow_index": 4
+}
